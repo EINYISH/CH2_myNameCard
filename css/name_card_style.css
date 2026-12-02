@@ -1,0 +1,84 @@
+body {
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding: 20px 0;
+  background-color: #d6e6f2;
+  font-family: "Apple Gothic";
+  color: #333;
+  line-height: 1.5;
+}
+
+body > a {
+  color: #769fcd;
+  text-decoration: none;
+  padding: 4px 8px;
+}
+
+body > a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin: 20px 0;
+  padding: 16px 24px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #d6e6f2;
+}
+
+#info img {
+  border-radius: 20%;
+  border: 2px solid #b9d7ea;
+}
+
+#hobby ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+}
+
+#hobby li {
+  padding: 4px 12px;
+  border-radius: 10px;
+  background-color: #d6e6f2;
+  color: #333;
+}
+
+#contact a {
+  color: #769fcd;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+#nickName,
+#impression,
+#message {
+  width: min(100%, 300px);
+  padding: 6px 8px;
+  border: 1px solid #b9d7ea;
+  border-radius: 6px;
+}
+
+#word button {
+  border: none;
+  border-radius: 10px;
+  background-color: #769fcd;
+  color: white;
+  padding: 9px 20px;
+  margin: 0 4px 0 0;
+}
+
+#word button:hover {
+  background-color: #b9d7ea;
+  color: #333;
+}
+
+footer {
+  padding: 10px 0;
+  text-align: center;
+  color: #769fcd;
+}
